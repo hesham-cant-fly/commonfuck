@@ -1,10 +1,10 @@
 #+title: CommonF*ck | brainfuck in purely common lisp reader macros
 
-#+begin_code lisp
+#+begin_src lisp
 (setup-brainfuck)
 ++++++++++[>+++++++>++++++++++>+++<<<-] I'm being ignored!!!
 >++.>+.+++++++..+++.>++.<<+++++++++++++++.>.+++.------.--------.>+.
-#+end_code
+#+end_src
 
 * What?
 Yep. the code above is both. valid common lisp program and valid brainf*ck program! All thanks to common lisp's reader macros.
