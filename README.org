@@ -1,0 +1,24 @@
+#+title: CommonF*ck | brainfuck in purely common lisp reader macros
+
+#+begin_code lisp
+(setup-brainfuck)
+++++++++++[>+++++++>++++++++++>+++<<<-] I'm being ignored!!!
+>++.>+.+++++++..+++.>++.<<+++++++++++++++.>.+++.------.--------.>+.
+#+end_code
+
+* What?
+Yep. the code above is both. valid common lisp program and valid brainf*ck program! All thanks to common lisp's reader macros.
+
+* How to use
+You can use it by just grabing =commonfuck.lisp= file from this repo and load it with the =LOAD= predicate. Finally just call =(setup-brainfuck)= and now you can write brainfuck in your lisp :D
+note that by calling =(setup-brainfuck)= there is no going back after. meaning you're only allowed to write brainfuck. nothing else.
+
+#+begin_src lisp
+(load "commonfuck.lisp") ;; assuming you put commonfuck.lisp along side with your file
+(setup-brainfuck)
+++++++++++[>+++++++>++++++++++>+++<<<-] I'm being ignored!!!
+>++.>+.+++++++..+++.>++.<<+++++++++++++++.>.+++.------.--------.>+.
+#+end_src
+
+* License
+This is in the public domain.
